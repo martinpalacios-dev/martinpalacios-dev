@@ -16,7 +16,7 @@ Soy estudiante de **Ingeniería en Software** en la **Universidad Técnica de Am
 
 - 📍 **Ubicación:** Ambato, Ecuador 🇪🇨
 - 🎓 **Universidad:** Universidad Técnica de Ambato (UTA)
-- 📚 **Semestre actual:** 4to Semestre — Ingeniería en Software
+- 📚 **Semestre actual:** 5to Semestre — Ingeniería en Software
 - 💡 **Intereses:** Desarrollo Backend, Bases de Datos, Algoritmos
 - 🌱 **Actualmente aprendiendo:** Patrones de diseño, Spring Boot, APIs REST
 - 🎯 **Meta:** Convertirme en un desarrollador full-stack sólido
