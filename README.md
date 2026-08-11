@@ -2,7 +2,7 @@
 
 # 👋 Hola, soy Martín Palacios
 
-### 🎓 Estudiante de Ingeniería en Software · 4to Semestre · Universidad Técnica de Ambato
+### 🎓 Estudiante de Ingeniería en Software · 5to Semestre · Universidad Técnica de Ambato
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E97F7&center=true&vCenter=true&width=435&lines=Desarrollador+en+formación+%F0%9F%9A%80;Java+%7C+JavaScript+%7C+SQL;Apasionado+por+el+código+limpio+✨;UTA+%7C+Ambato%2C+Ecuador+🇪🇨)](https://git.io/typing-svg)
 
