@@ -2,142 +2,63 @@
 
 # 👋 Hola, soy Martín Palacios
 
-### 🎓 Estudiante de Ingeniería en Software · 5to Semestre · Universidad Técnica de Ambato
+**Ingeniería en Software · 6.º semestre · Universidad Técnica de Ambato**  
+📍 Ambato, Ecuador 🇪🇨
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E97F7&center=true&vCenter=true&width=435&lines=Desarrollador+en+formación+%F0%9F%9A%80;Java+%7C+JavaScript+%7C+SQL;Apasionado+por+el+código+limpio+✨;UTA+%7C+Ambato%2C+Ecuador+🇪🇨)](https://git.io/typing-svg)
+![Backend, APIs REST y bases de datos](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1800&color=4493F8&center=true&vCenter=true&width=460&lines=Backend+con+Java+y+C%23;APIs+REST+y+microservicios;Bases+de+datos+y+SQL)
+
+[Proyectos](#proyectos-destacados) · [Tecnologías](#tecnologías) · [Contacto](#contacto)
 
 </div>
 
----
+Me gusta trabajar en el **backend**, desde el diseño de la base de datos hasta la API que consume la interfaz. También desarrollo aplicaciones web con Angular y React.
 
-## 🧑‍💻 Sobre mí
+Una pregunta que me interesa es qué pasa cuando un servicio falla a mitad de una operación. En mis proyectos de facturación y punto de venta, eso significa pensar en cómo conservar los datos de una venta y evitar que se registre dos veces.
 
-Soy estudiante de **Ingeniería en Software** en la **Universidad Técnica de Ambato (UTA)**, cursando el **4to semestre**. Me apasiona construir soluciones tecnológicas limpias, eficientes y escalables. Siempre en busca de aprender nuevas tecnologías y buenas prácticas de desarrollo.
+## Proyectos destacados
 
-- 📍 **Ubicación:** Ambato, Ecuador 🇪🇨
-- 🎓 **Universidad:** Universidad Técnica de Ambato (UTA)
-- 📚 **Semestre actual:** 5to Semestre — Ingeniería en Software
-- 💡 **Intereses:** Desarrollo Backend, Bases de Datos, Algoritmos
-- 🌱 **Actualmente aprendiendo:** Patrones de diseño, Spring Boot, APIs REST
-- 🎯 **Meta:** Convertirme en un desarrollador full-stack sólido
+### 🧾 [Sistema de facturación](https://github.com/martinpalacios-dev/SistemaFacturacion)
 
----
+Proyecto académico para gestionar clientes, productos y facturas. El sistema calcula los impuestos y el total de cada venta a partir de los productos seleccionados.
 
-## 🛠️ Tecnologías y Herramientas
+**Java · SQL**
 
-### Lenguajes
+### 📍 Seguridad UTA
+
+Proyecto en equipo para reportar emergencias en el campus Huachi. La aplicación permite enviar una alerta con la ubicación del usuario. El sistema identifica la zona del campus y avisa a los guardias en tiempo real.
+
+**ASP.NET Core · Ionic · WebSocket · SQL Server · Docker**
+
+### 🛒 PosOdoo
+
+Punto de venta web para Ecuador. La interfaz de React se comunica con una API en ASP.NET Core que conecta el proceso de venta con Odoo Community.
+
+**React · Bootstrap · ASP.NET Core · Odoo**
+
+[Ver mis repositorios en GitHub ↗](https://github.com/martinpalacios-dev?tab=repositories)
+
+## Tecnologías
+
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-22577A?style=for-the-badge)
 
-### Bases de Datos
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+| Área | Tecnologías que he usado |
+| --- | --- |
+| Backend | Spring Boot, ASP.NET Core, Node.js, Express, FastAPI |
+| Web y móvil | Angular, React, Ionic, Bootstrap, HTML, CSS |
+| Bases de datos | SQL Server, Oracle, PostgreSQL, MySQL, MongoDB |
+| Comunicación entre servicios | APIs REST, WebSocket, RabbitMQ |
+| Entorno de desarrollo y despliegue | Git, GitHub, Docker Compose, Nginx, Linux en WSL |
 
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## Actividad en GitHub
 
-### Herramientas
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
+[![Gráfico de contribuciones de Martín Palacios](https://github-readme-activity-graph.vercel.app/graph?username=martinpalacios-dev&theme=tokyo-night&hide_border=true&custom_title=Contribuciones)](https://github.com/martinpalacios-dev)
 
----
+## Contacto
 
-## 📊 Estadísticas de GitHub
+¿Tienes una pregunta sobre algún proyecto o una idea para colaborar? Escríbeme a [martin03pl@gmail.com](mailto:martin03pl@gmail.com) o a mi [correo de la UTA](mailto:mpalacios6776@uta.edu.ec).
 
-<div align="center">
-
-![Martin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=martinpalacios-dev&show_icons=true&theme=tokyonight&hide_border=true&locale=es)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=martinpalacios-dev&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=martinpalacios-dev&theme=tokyonight&hide_border=true&locale=es)
-
-</div>
-
----
-
-## 🚀 Proyectos Destacados
-
-### 🧾 [SistemaFacturacion](https://github.com/martinpalacios-dev/SistemaFacturacion)
-
-> Sistema de facturación desarrollado como proyecto académico en la UTA.
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Status](https://img.shields.io/badge/Estado-En%20desarrollo-yellow?style=flat-square)
-
-**Características:**
-- 📄 Generación y gestión de facturas
-- 🗄️ Persistencia de datos con SQL
-- 👥 Gestión de clientes y productos
-- 💰 Cálculo automático de totales e impuestos
-
----
-
-### 📁 Más proyectos en mi GitHub
-
-| Proyecto | Descripción | Tecnologías |
-|----------|-------------|-------------|
-| 🔜 Próximamente | Proyectos en desarrollo en la UTA | Java, JS, SQL |
-
----
-
-## 📈 Actividad de Contribución
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=martinpalacios-dev&theme=tokyo-night&hide_border=true)
-
-</div>
-
----
-
-## 🎓 Formación Académica
-
-```
-🏛️  Universidad Técnica de Ambato (UTA)
-📖  Ingeniería en Software
-📅  2023 - Presente
-📍  Ambato, Tungurahua, Ecuador
-📊  Semestre actual: 6to Semestre
-```
-
-### Materias Relevantes
-- ✅ Programación Orientada a Objetos (Java)
-- ✅ Introducción a Redes
-- ✅ Estructura de Datos
-- 🔄 Computación Visual
-- 🔄 Base de Datos I (SQL, MySQL)
-
----
-
-## 💬 Conectemos
-
-<div align="center">
-
-[![Gmail Personal](https://img.shields.io/badge/Gmail-martin03pl@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:martin03pl@gmail.com)
-[![Gmail UTA](https://img.shields.io/badge/UTA-mpalacios6776@uta.edu.ec-0072CE?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mpalacios6776@uta.edu.ec)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-0961351649-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/593961351649)
-[![GitHub](https://img.shields.io/badge/GitHub-martinpalacios-dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/martinpalacios-dev)
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 Frase que me motiva
-
-> *"El código es como el humor. Cuando tienes que explicarlo, es malo."* — Cory House
-
----
-
-![Visitor Count](https://komarev.com/ghpvc/?username=martinpalacios-dev&color=2e97f7&style=flat-square&label=Visitas+al+perfil)
-
-⭐ **Si algo de lo que hago te parece útil, ¡dale una estrella!** ⭐
-
-</div>
+[![WhatsApp 0961351649](https://img.shields.io/badge/WhatsApp-0961351649-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/593961351649)
