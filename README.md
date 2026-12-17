@@ -103,7 +103,7 @@ Soy estudiante de **Ingeniería en Software** en la **Universidad Técnica de Am
 📖  Ingeniería en Software
 📅  2023 - Presente
 📍  Ambato, Tungurahua, Ecuador
-📊  Semestre actual: 4to Semestre
+📊  Semestre actual: 6to Semestre
 ```
 
 ### Materias Relevantes
